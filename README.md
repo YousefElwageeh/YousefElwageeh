@@ -237,7 +237,7 @@ Download Sabeq Active and start walking toward your next achievement.
 </p>
 
 **Tech:** `Flutter` `Firebase` `Health APIs`
-
+<!--
 ### 🚖 TaxiDriver App
 
 Taxi solution with real-time tracking and driver features.
@@ -249,7 +249,7 @@ Taxi solution with real-time tracking and driver features.
 </p>
 
 **Status:** Under Review
-
+-->
 ### 📱 More Coming Soon...
 
 Exciting new projects in development.
