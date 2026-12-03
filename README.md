@@ -118,7 +118,38 @@ The Police Club for Sports and Shooting is a club that aims to improve the quali
 </p>
 
 **Tech:** `Flutter` `Firebase` `REST APIs`
+### 📚 AL-AREF (العارف)
 
+Al-Aref is the student app for private teacher platforms. Every teacher or learning center runs their own platform, and the app opens it with the teacher's own look: colors, fonts and logo. One account works on every platform you study on.
+
+**Features:**
+- Open your teacher's platform with a teacher code, a link or a QR code, and switch between platforms from one account.
+- Browse a platform's courses without an account, then sign in when you want to watch or join.
+- Pick up where you stopped: continue watching from the last lesson, and track your progress in every course.
+- Take exams and assignments with a live timer. Every answer is saved as you go, so you can resume if the app closes. Multiple-answer questions are supported.
+- Activate course, lesson and bundle access with a teacher's code.
+- Ask the study assistant about a lesson, even about the exact moment in the video you paused on.
+- Ask your teacher questions in course Q&A, and read the published answers.
+- Let a parent follow your progress, only with your approval.
+- Invite friends with a referral code, where your teacher turns it on.
+- Lessons play in the app: encrypted HLS, Bunny, or YouTube. Screen capture is blocked while a lesson plays, and a watermark carries your name.
+
+**What Makes Al-Aref Unique?**
+- One codebase for every teacher: each platform's design comes from the server, so a teacher's changes show up without an app update.
+- Arabic-first (RTL), with light and dark mode.
+- A study assistant built into every lesson, so questions get answered at the moment you ask them.
+
+
+Built with Flutter · Cubit (flutter_bloc) · go_router · Dio · freezed
+
+<p>
+<a href="https://play.google.com/store/apps/details?id=com.Education.El3aref">
+<img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" />
+</a>
+<a href="https://apps.apple.com/app/idYOUR_APP_ID">
+<img src="https://img.shields.io/badge/App_Store-0D6EFD?style=for-the-badge&logo=apple&logoColor=white" />
+</a>
+</p>
 ### 🧩 SABEQ
 
 Sabeq revolutionizes the way you train, learn, and explore by introducing gamified, interactive challenges for all audiences. Whether you're a corporate trainer, an adventurer, a student, or a tourist, Sabeq offers exciting experiences tailored just for you.
