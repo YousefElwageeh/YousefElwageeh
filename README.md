@@ -56,6 +56,71 @@
 
 ## 🚀 Featured Projects
 
+### 🎓 AL-AREF (العارف)
+
+Al-Aref is the student app for private teacher platforms. Every teacher or learning center runs their own platform, and the app opens it with the teacher's own look: colors, fonts and logo. One account works on every platform you study on.
+
+**Features:**
+- Open your teacher's platform with a teacher code, a link or a QR code, and switch between platforms from one account.
+- Browse a platform's courses without an account, then sign in when you want to watch or join.
+- Pick up where you stopped: continue watching from the last lesson, and track your progress in every course.
+- Take exams and assignments with a live timer. Every answer is saved as you go, so you can resume if the app closes. Multiple-answer questions are supported.
+- Activate course, lesson and bundle access with a teacher's code.
+- Ask the study assistant about a lesson, even about the exact moment in the video you paused on.
+- Ask your teacher questions in course Q&A, and read the published answers.
+- Let a parent follow your progress, only with your approval.
+- Invite friends with a referral code, where your teacher turns it on.
+- Lessons play in the app: encrypted HLS, Bunny, or YouTube. Screen capture is blocked while a lesson plays, and a watermark carries your name.
+
+**What Makes Al-Aref Unique?**
+- One codebase for every teacher: each platform's design comes from the server, so a teacher's changes show up without an app update.
+- Arabic-first (RTL), with light and dark mode.
+- A study assistant built into every lesson, so questions get answered at the moment you ask them.
+
+
+Built with Flutter · Cubit (flutter_bloc) · go_router · Dio · freezed
+
+<p>
+<a href="https://play.google.com/store/apps/details?id=com.Education.El3aref">
+<img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" />
+</a>
+<a href="https://apps.apple.com/app/idYOUR_APP_ID">
+<img src="https://img.shields.io/badge/App_Store-0D6EFD?style=for-the-badge&logo=apple&logoColor=white" />
+</a>
+</p>
+
+### 📚 Alaa Hamed – Official App
+
+The official Islamic e-learning app of Sheikh Alaa Hamed, trusted by **100,000+ learners on Google Play**. Students follow structured courses in Tajweed, Fiqh, Aqeedah, Seerah and more through video, audio and reading, with quizzes, certificates and progress tracking, in a fully Arabic (RTL) experience.
+
+**Features:**
+- Structured learning paths (tracks → units → lessons) with enrollments, saved courses and search.
+- Video lessons with an embedded YouTube player, plus live sessions.
+- Audio lectures with a persistent mini player across the whole app.
+- PDF lesson summaries, personal notes per lesson, quizzes and verifiable certificates.
+- Study statistics, "continue where you left off" and recent lessons.
+- Push notifications, guest mode, and light and dark themes.
+
+**Most Complex Features:**
+- **Background audio engine:** `audio_service` + `just_audio` run as a foreground media service with lock-screen and headset controls, cached streaming, and a mini player kept in sync on every screen.
+- **SoundCloud stream resolution:** lecture links are resolved at runtime and the best playable stream format is chosen.
+- **Offline download manager:** one global manager runs parallel downloads with live progress notifications, cancellation and storage checks, and keeps a local SQLite library for offline listening.
+- **Progress tracking:** lesson progress is stored locally and on the server to power resume, recent lessons and study stats.
+- **Real-time notifications:** Firebase Cloud Messaging with local notification channels, in-app notification history and deep-link redirects.
+- **Production hardening:** in-app update checks, battery-optimization handling for uninterrupted playback, and tuned R8 shrinking rules.
+- **Architecture:** clean layered architecture with BLoC/Cubit, `get_it` dependency injection, `Either`-based error handling and 600+ automated tests.
+
+<p>
+<a href="https://play.google.com/store/apps/details?id=com.da3wa.alaaHammed">
+<img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" />
+</a>
+<a href="https://apps.apple.com/app/idYOUR_APP_STORE_ID">
+<img src="https://img.shields.io/badge/App_Store-0D6EFD?style=for-the-badge&logo=apple&logoColor=white" />
+</a>
+<img src="https://img.shields.io/badge/Downloads-100K%2B-F59E0B?style=for-the-badge" />
+</p>
+
+
 ### 🎓 Quanta - Your Complete Learning Platform
 
 Quanta is a structured learning platform that combines modern technology with high-quality educational content to support students through every stage of their academic journey.
@@ -118,38 +183,7 @@ The Police Club for Sports and Shooting is a club that aims to improve the quali
 </p>
 
 **Tech:** `Flutter` `Firebase` `REST APIs`
-### 📚 AL-AREF (العارف)
 
-Al-Aref is the student app for private teacher platforms. Every teacher or learning center runs their own platform, and the app opens it with the teacher's own look: colors, fonts and logo. One account works on every platform you study on.
-
-**Features:**
-- Open your teacher's platform with a teacher code, a link or a QR code, and switch between platforms from one account.
-- Browse a platform's courses without an account, then sign in when you want to watch or join.
-- Pick up where you stopped: continue watching from the last lesson, and track your progress in every course.
-- Take exams and assignments with a live timer. Every answer is saved as you go, so you can resume if the app closes. Multiple-answer questions are supported.
-- Activate course, lesson and bundle access with a teacher's code.
-- Ask the study assistant about a lesson, even about the exact moment in the video you paused on.
-- Ask your teacher questions in course Q&A, and read the published answers.
-- Let a parent follow your progress, only with your approval.
-- Invite friends with a referral code, where your teacher turns it on.
-- Lessons play in the app: encrypted HLS, Bunny, or YouTube. Screen capture is blocked while a lesson plays, and a watermark carries your name.
-
-**What Makes Al-Aref Unique?**
-- One codebase for every teacher: each platform's design comes from the server, so a teacher's changes show up without an app update.
-- Arabic-first (RTL), with light and dark mode.
-- A study assistant built into every lesson, so questions get answered at the moment you ask them.
-
-
-Built with Flutter · Cubit (flutter_bloc) · go_router · Dio · freezed
-
-<p>
-<a href="https://play.google.com/store/apps/details?id=com.Education.El3aref">
-<img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" />
-</a>
-<a href="https://apps.apple.com/app/idYOUR_APP_ID">
-<img src="https://img.shields.io/badge/App_Store-0D6EFD?style=for-the-badge&logo=apple&logoColor=white" />
-</a>
-</p>
 ### 🧩 SABEQ
 
 Sabeq revolutionizes the way you train, learn, and explore by introducing gamified, interactive challenges for all audiences. Whether you're a corporate trainer, an adventurer, a student, or a tourist, Sabeq offers exciting experiences tailored just for you.
